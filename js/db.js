@@ -1693,6 +1693,12 @@ const typeList =
         type: 0,
     },
     {
+        id: 510,
+        y: 95,
+        fontColor: -11594,
+        type: 0,
+    },
+    {
         id: 511,
         y: 63,
         fontColor: -1,
@@ -1708,6 +1714,36 @@ const typeList =
         id: 513,
         y: 79,
         fontColor: -30829,
+        type: 0,
+    },
+    {
+        id: 517,
+        y: 85,
+        fontColor: -3110,
+        type: 0,
+    },
+    {
+        id: 518,
+        y: 127,
+        fontColor: -1,
+        type: 0,
+    },
+    {
+        id: 519,
+        y: 90,
+        fontColor: -65870,
+        type: 0,
+    },
+    {
+        id: 520,
+        y: 106,
+        fontColor: -1,
+        type: 0,
+    },
+    {
+        id: 521,
+        y: 44,
+        fontColor: -402792,
         type: 0,
     },
 ]
